@@ -1,11 +1,11 @@
 # Amazon India vs Flipkart — E-Commerce Performance Analytics
 
 **Author / Maintainer:** Kartik Mehta ([GitHub](https://github.com/kartikmehta1717))  
-**Repository:** [Amazon-vs-Flipkart-Ecommerce-Analytics.](https://github.com/kartikmehta1717/Amazon-vs-Flipkart-Ecommerce-Analytics.)
+**Repository:** [Amazon-vs-Flipkart-Ecommerce-Analytics](https://github.com/kartikmehta1717/Amazon-vs-Flipkart-Ecommerce-Analytics)
 
 ## Project status
 - **MySQL Database & SQL Analysis (Completed):** Created the `a_vs_f` database in MySQL 8.0, loaded **161,279 rows** across 7 tables from `data/processed/`, added table indexes, reviewed and fixed `sql/Amazon_vs_Flipkart_Analysis_Reference.sql`, and executed all 14 analytical queries.
-- **GitHub Upload (Completed):** Initialized Git and pushed the project to `https://github.com/kartikmehta1717/Amazon-vs-Flipkart-Ecommerce-Analytics.`.
+- **GitHub Upload (Completed):** Initialized Git and pushed the project to `https://github.com/kartikmehta1717/Amazon-vs-Flipkart-Ecommerce-Analytics`.
 - **Power BI (In Progress):** Customizing the interactive dashboard with updated KPIs and insights.
 
 ## Tools
