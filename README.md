@@ -43,12 +43,6 @@ Loaded tables in `a_vs_f`:
 - `powerbi/`: reference PBIX; create your own dashboard copy here
 - `documentation/`: reference README and license
 
-## Attribution
-This workspace includes reference materials from:
-https://github.com/mayanksingh2108/Amazon-vs-Flipkart-Performance-Project
-
-The original project and its assets belong to their respective author. Retain applicable license/attribution notices. Do not claim copied work as entirely original.
-
 ## Next steps
 1. Inspect raw workbook sheets and dimensions in Excel if needed.
 2. Re-run and validate the cleaning workflow in Python.
