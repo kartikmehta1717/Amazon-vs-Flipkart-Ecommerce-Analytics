@@ -1,11 +1,12 @@
 # Amazon India vs Flipkart — E-Commerce Performance Analytics
 
 **Author / Maintainer:** Kartik Mehta ([GitHub](https://github.com/kartikmehta1717))  
-**Repository Status:** Local workspace (not yet uploaded to GitHub)
+**Repository:** [Amazon-vs-Flipkart-Ecommerce-Analytics.](https://github.com/kartikmehta1717/Amazon-vs-Flipkart-Ecommerce-Analytics.)
 
 ## Project status
 - **MySQL Database & SQL Analysis (Completed):** Created the `a_vs_f` database in MySQL 8.0, loaded **161,279 rows** across 7 tables from `data/processed/`, added table indexes, reviewed and fixed `sql/Amazon_vs_Flipkart_Analysis_Reference.sql`, and executed all 14 analytical queries.
-- **Power BI & Final Packaging (In Progress):** Customizing the dashboard and preparing the project for upload to `https://github.com/kartikmehta1717`.
+- **GitHub Upload (Completed):** Initialized Git and pushed the project to `https://github.com/kartikmehta1717/Amazon-vs-Flipkart-Ecommerce-Analytics.`.
+- **Power BI (In Progress):** Customizing the interactive dashboard with updated KPIs and insights.
 
 ## Tools
 - Microsoft Excel: initial inspection, cleaning checks, PivotTables and charts
@@ -52,4 +53,3 @@ The original project and its assets belong to their respective author. Retain ap
 1. Inspect raw workbook sheets and dimensions in Excel if needed.
 2. Re-run and validate the cleaning workflow in Python.
 3. Build a redesigned Power BI dashboard with custom KPIs and insights.
-4. Initialize Git and upload the completed project to `https://github.com/kartikmehta1717`.
